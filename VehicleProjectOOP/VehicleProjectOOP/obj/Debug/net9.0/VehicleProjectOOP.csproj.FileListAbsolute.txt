@@ -1,0 +1,14 @@
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\bin\Debug\net9.0\VehicleProjectOOP.exe
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\bin\Debug\net9.0\VehicleProjectOOP.deps.json
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\bin\Debug\net9.0\VehicleProjectOOP.runtimeconfig.json
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\bin\Debug\net9.0\VehicleProjectOOP.dll
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\bin\Debug\net9.0\VehicleProjectOOP.pdb
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.GeneratedMSBuildEditorConfig.editorconfig
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.AssemblyInfoInputs.cache
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.AssemblyInfo.cs
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.csproj.CoreCompileInputs.cache
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.dll
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\refint\VehicleProjectOOP.dll
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.pdb
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\VehicleProjectOOP.genruntimeconfig.cache
+F:\NewOneWithIti\ITI\C#Tasks\VehicleProjectOOP\VehicleProjectOOP\obj\Debug\net9.0\ref\VehicleProjectOOP.dll
